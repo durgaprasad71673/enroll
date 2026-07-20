@@ -1,57 +1,167 @@
-Setup Your Mac is an open-source automation project for macOS. It helps IT administrators automatically configure new Mac computers after they are enrolled in a Mobile Device Management (MDM) solution such as Jamf Pro.
+# 🍎 Setup Your Mac
 
-Instead of manually installing software and configuring settings, the project automates these tasks and provides users with a simple graphical interface using swiftDialog.
+Setup Your Mac is an open-source macOS automation project that simplifies the deployment and configuration of new Mac devices. It automates software installation, system configuration, and validation using **Bash scripting**, **Jamf Pro**, and **swiftDialog**, providing a smooth onboarding experience for both IT administrators and end users.
 
-Purpose
+---
 
-The main goals of the project are to:
+## 📖 Overview
 
-Automate Mac setup after enrollment.
-Reduce manual work for IT teams.
-Ensure every Mac is configured consistently.
-Improve the end-user onboarding experience.
-Technologies Used
-Bash – Automation scripting.
-Jamf Pro – Apple device management (MDM).
-swiftDialog – Interactive dialog windows for macOS.
-macOS – Operating system.
-Main Script
-Setup-Your-Mac-via-Dialog.bash
+Deploying a new Mac manually can be time-consuming and error-prone. Setup Your Mac automates the entire setup process after a Mac is enrolled in a Mobile Device Management (MDM) solution such as **Jamf Pro**.
 
-This is the primary script of the project. It:
+The project provides an interactive graphical interface that guides users through the setup while automatically installing applications, configuring settings, and validating successful installation.
 
-Displays an interactive setup window.
-Installs required applications.
-Runs Jamf Pro policies.
-Shows installation progress.
-Verifies that installation is complete.
-SYM-Helper
+---
 
-The README also introduces SYM-Helper, a companion application that makes configuring and customizing Setup Your Mac easier.
+## ✨ Features
 
-It allows administrators to manage script settings without editing the Bash script manually.
+- 🚀 Automated Mac provisioning
+- 🖥️ Interactive setup using swiftDialog
+- 📦 Automatic software installation
+- ✅ Validation of installed applications
+- 🔄 Reminder prompts for incomplete setups
+- ⚡ Faster deployment with minimal manual effort
+- 🛡️ Consistent configuration across all devices
 
-Prompt-to-Setup-Your-Mac
+---
 
-Another important feature described in the README is the Prompt-to-Setup-Your-Mac script.
+## 🛠️ Technologies Used
 
-Its purpose is to:
+- **Bash Scripting**
+- **Jamf Pro**
+- **swiftDialog**
+- **macOS**
+- **GitHub**
 
-Detect Macs that have enrolled but have not completed setup.
-Continue reminding users to run the setup process.
-Ensure every device is fully configured.
-Contributors
+---
 
-The README thanks all project contributors and provides links for developers who want to contribute improvements to the project.
+## 📁 Project Structure
 
-Documentation
+```
+Setup-Your-Mac/
+│── README.md
+│── Setup-Your-Mac-via-Dialog.bash
+│── Prompt-to-Setup-Your-Mac.bash
+│── CHANGELOG.md
+│── CONTRIBUTING.md
+│── CONTRIBUTORS.md
+│── LICENSE
+│── AGENTS.md
+│
+├── Images/
+│     ├── icons
+│     └── screenshots
+│
+└── Validations/
+      ├── CiscoUmbrella
+      ├── MicrosoftOffice365
+      ├── CrowdStrike
+      ├── GlobalProtect
+      ├── Sophos
+      └── Printer
+```
 
-The README contains links to:
+---
 
-Project Wiki
-Releases
-Documentation
-Contribution Guide
-Change Log
+## ⚙️ Workflow
 
-These resources help administrators install, customize, and maintain the project.
+1. Enroll a Mac device into Jamf Pro.
+2. Launch the **Setup Your Mac** script.
+3. Display an interactive setup window using swiftDialog.
+4. Install required software and configure settings.
+5. Run validation scripts.
+6. Prompt users if setup is incomplete.
+7. Complete deployment successfully.
+
+---
+
+## 📂 Main Scripts
+
+### Setup-Your-Mac-via-Dialog.bash
+
+The primary automation script responsible for:
+
+- Displaying setup progress
+- Installing applications
+- Executing Jamf policies
+- Configuring macOS
+- Verifying successful installation
+
+---
+
+### Prompt-to-Setup-Your-Mac.bash
+
+This script:
+
+- Detects incomplete setups
+- Sends reminder prompts
+- Encourages users to complete configuration
+
+---
+
+### Validation Scripts
+
+Validation scripts verify that required software has been installed correctly before marking the deployment as complete.
+
+Examples include:
+
+- Microsoft Office 365
+- Cisco Umbrella
+- CrowdStrike Falcon
+- GlobalProtect VPN
+- Sophos Endpoint
+- Printer Installation
+
+---
+
+## 🎯 Advantages
+
+- Reduces manual configuration
+- Saves IT administration time
+- Improves deployment consistency
+- Minimizes installation errors
+- Enhances user experience
+- Supports enterprise-scale environments
+
+---
+
+## 🚀 Future Enhancements
+
+- Support additional MDM platforms
+- Cloud-based configuration management
+- Automated reporting and analytics
+- Enhanced deployment monitoring
+- Additional software validation modules
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository.
+2. Create a new branch.
+3. Commit your changes.
+4. Push the branch.
+5. Open a Pull Request.
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 🙏 Acknowledgements
+
+Special thanks to the contributors and the open-source community for developing and maintaining **Setup Your Mac**, **Jamf Pro**, and **swiftDialog**.
+
+---
+
+## 📧 Contact
+
+For questions, suggestions, or improvements, please open an issue or submit a pull request through GitHub.
+
+---
+
+⭐ **If you find this project useful, don't forget to star the repository!**.
